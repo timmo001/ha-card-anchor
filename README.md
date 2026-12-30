@@ -38,6 +38,7 @@ pnpm publish-to-local
 ```
 
 This builds, checks `dist/ha-card-anchor.js`, and rsyncs it to `/config/www/community/ha-card-anchor/` on the remote.
+
 <!-- ha-marketplace:exclude-end -->
 
 ## Usage
