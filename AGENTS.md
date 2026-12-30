@@ -1,6 +1,6 @@
 # Anchor Card
 
-A Home Assistant dashboard card (`custom:ha-card-anchor`) that gives a dashboard stable in-page anchor targets. It's a Lit web component in `src/card/ha-card-anchor.js`, built with rolldown into `dist/ha-card-anchor.js` and distributed through HACS.
+A Home Assistant dashboard card (`custom:ha-card-anchor`) that gives a dashboard stable in-page anchor targets. It's a Lit web component in `src/card/ha-card-anchor.js`, built with rolldown into `dist/ha-card-anchor.js` and distributed through the Marketplace.
 
 ## Stack
 
@@ -18,6 +18,6 @@ A Home Assistant dashboard card (`custom:ha-card-anchor`) that gives a dashboard
 
 ## Rollout
 
-- Pull requests and pushes to `main` run the Lint, Build and HACS Validate workflows from `timmo001/workflows`.
+- Pull requests and pushes to `main` run the Lint, Build and Marketplace Validate workflows from `timmo001/workflows`.
 - Publishing a GitHub release runs the shared release workflow, which attaches the built card with provenance.
 - Work on the current branch.
