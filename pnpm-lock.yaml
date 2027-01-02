@@ -1198,13 +1198,13 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  baseline-browser-mapping@2.11.46:
-    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
+  baseline-browser-mapping@2.11.47:
+    resolution: {integrity: sha512-DgQO4E9pKdgLSv5X5TutYIdi6tAgKmOPYHSw3QIIrGcJwuLRk6RiPSjiwhX99KLmXpJ8PCwRh4ROJAMedCgIWQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  browserslist@4.30.0:
-    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
+  browserslist@4.30.1:
+    resolution: {integrity: sha512-HgwQ8fqZzW2wTpHVOL9I2NB+cCNtwqidQvnFWLsGCCJv/un56bk1Wzh2fHJRsqtPxp7r88VqAW4Ktx7cXbvSKg==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -1223,8 +1223,8 @@ packages:
       supports-color:
         optional: true
 
-  electron-to-chromium@1.5.515:
-    resolution: {integrity: sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==}
+  electron-to-chromium@1.5.518:
+    resolution: {integrity: sha512-cxFDu0L6zmUM+dcVmAk9AbxsRN6rMIoL93bldEG6dgoSWl1SCV/VfZP0eNT49pR0me3F5VsCMak6Ilwd33FlOg==}
 
   empathic@2.1.0:
     resolution: {integrity: sha512-AnfC1ATldl49/cvZdLPDjBfrRNwbDO05aibiOtzQu3qtlbJtomNLhF30HEtn/7iBz50dlMECqATo3fG0LrdEgw==}
@@ -1288,8 +1288,8 @@ packages:
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
-  node-releases@2.0.71:
-    resolution: {integrity: sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==}
+  node-releases@2.0.72:
+    resolution: {integrity: sha512-DfKVDIpTT6idibqkOHHrgDpjY30KNm2NDr1i4pTFwDxkhS4C+9ydkx0IAV9WVMYc5kBtCsNTgTc2BXPcdRELDw==}
     engines: {node: '>=18'}
 
   obug@3.0.0:
@@ -1453,7 +1453,7 @@ snapshots:
     dependencies:
       '@babel/compat-data': 8.1.7
       '@babel/helper-validator-option': 8.1.5
-      browserslist: 4.30.0
+      browserslist: 4.30.1
       flru: 1.0.2
       verkit: 0.5.0
 
@@ -2258,15 +2258,15 @@ snapshots:
   '@typescript/typescript-win32-x64@7.1.2':
     optional: true
 
-  baseline-browser-mapping@2.11.46: {}
+  baseline-browser-mapping@2.11.47: {}
 
-  browserslist@4.30.0:
+  browserslist@4.30.1:
     dependencies:
-      baseline-browser-mapping: 2.11.46
+      baseline-browser-mapping: 2.11.47
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.515
-      node-releases: 2.0.71
-      update-browserslist-db: 1.4.1(browserslist@4.30.0)
+      electron-to-chromium: 1.5.518
+      node-releases: 2.0.72
+      update-browserslist-db: 1.4.1(browserslist@4.30.1)
 
   caniuse-lite@1.0.30001835: {}
 
@@ -2276,7 +2276,7 @@ snapshots:
     dependencies:
       ms: 2.1.3
 
-  electron-to-chromium@1.5.515: {}
+  electron-to-chromium@1.5.518: {}
 
   empathic@2.1.0: {}
 
@@ -2322,7 +2322,7 @@ snapshots:
 
   ms@2.1.3: {}
 
-  node-releases@2.0.71: {}
+  node-releases@2.0.72: {}
 
   obug@3.0.0: {}
 
@@ -2451,9 +2451,9 @@ snapshots:
 
   unicode-property-aliases-ecmascript@2.2.0: {}
 
-  update-browserslist-db@1.4.1(browserslist@4.30.0):
+  update-browserslist-db@1.4.1(browserslist@4.30.1):
     dependencies:
-      browserslist: 4.30.0
+      browserslist: 4.30.1
       escalade: 3.2.0
       picocolors: 1.1.1
 
